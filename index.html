@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Condiman — front-end developer and designer.">
+  <title>Alex Condiman — Front-End Developer & Designer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b5bf6'/%3E%3Ctext x='32' y='45' font-size='34' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EAC%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- animated background + scroll progress -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="blob blob-1"></span><span class="blob blob-2"></span><span class="blob blob-3"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <a class="btn-primary skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="container nav">
+      <!-- ✏️ EDIT: your name -->
+      <div class="logo">alex<span>condiman</span>.</div>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button class="btn-outline" id="theme-btn" type="button" aria-pressed="false">🌙 Dark mode</button>
+      </nav>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="availability"><span class="dot"></span> Available for freelance work</span>
+          <!-- ✏️ EDIT: name, rotating roles, and intro -->
+          <h1>Hi, I'm <span class="grad">Alex Condiman</span>.</h1>
+          <p class="role">I build as a
+            <span class="rotator" id="rotator">
+              <span class="rotator-item is-active">front-end developer</span>
+              <span class="rotator-item">UI designer</span>
+              <span class="rotator-item">accessibility nerd</span>
+            </span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="intro">I build fast, accessible websites and interfaces that feel effortless to use. Currently turning coffee into clean, thoughtful code.</p>
+          <div class="hero-actions">
+            <a class="btn-primary magnetic" href="#work">View my work <span>→</span></a>
+            <a class="btn-outline magnetic" href="#contact">Get in touch</a>
+          </div>
+          <!-- ✏️ EDIT: data-count = your numbers (counters animate on scroll) -->
+          <div class="stats" id="stats">
+            <div class="stat"><strong><span class="counter" data-count="5">0</span>+</strong><span>Years experience</span></div>
+            <div class="stat"><strong><span class="counter" data-count="30">0</span>+</strong><span>Projects shipped</span></div>
+            <div class="stat"><strong><span class="counter" data-count="12">0</span></strong><span>Happy clients</span></div>
+          </div>
+        </div>
+
+        <!-- ✏️ EDIT: replace with <img src="me.jpg" alt="Your photo"> -->
+        <div class="portrait-wrap" aria-hidden="true">
+          <div class="portrait-glow"></div>
+          <div class="orbit"></div>
+          <div class="portrait-ring"><div class="portrait-initials">AC</div></div>
+          <span class="float-badge badge-1">⚡ Front-end</span>
+          <span class="float-badge badge-2">🎨 UI / UX</span>
+          <span class="float-badge badge-3">📍 Remote · Worldwide</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"></a>
+    </section>
+
+    <!-- ================= SKILLS MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML5 <b>✦</b></span><span>CSS3 <b>✦</b></span><span>JavaScript <b>✦</b></span><span>React <b>✦</b></span>
+        <span>Figma <b>✦</b></span><span>Node.js <b>✦</b></span><span>Accessibility <b>✦</b></span><span>Motion <b>✦</b></span>
+        <span>HTML5 <b>✦</b></span><span>CSS3 <b>✦</b></span><span>JavaScript <b>✦</b></span><span>React <b>✦</b></span>
+        <span>Figma <b>✦</b></span><span>Node.js <b>✦</b></span><span>Accessibility <b>✦</b></span><span>Motion <b>✦</b></span>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About</span>
+          <h2>A bit about me</h2>
+          <div class="head-rule"></div>
+        </div>
+        <div class="about-grid">
+          <div class="prose reveal">
+            <!-- ✏️ EDIT: your story -->
+            <p>I'm a developer based in Manila who loves the space where <strong>design meets engineering</strong>. I started out making small websites for friends and now spend my days building products used by thousands of people.</p>
+            <p>My focus is on clean code, thoughtful details, and performance. When I'm not at my desk, you'll find me sketching interfaces, reading about typography, or hunting for good coffee.</p>
+            <p><strong>What I care about:</strong> accessibility, fast load times, and interfaces that don't need a manual.</p>
+          </div>
+          <div class="panel reveal" id="skills-panel">
+            <h3>🛠️ Core strengths</h3>
+            <!-- ✏️ EDIT: data-level = 0–100; bars fill when scrolled into view -->
+            <div class="skill-bars" id="skill-bars">
+              <div class="skill-row"><span>Front-end development</span><span>95%</span></div>
+              <div class="bar"><i data-level="95"></i></div>
+              <div class="skill-row"><span>UI / visual design</span><span>85%</span></div>
+              <div class="bar"><i data-level="85"></i></div>
+              <div class="skill-row"><span>Accessibility</span><span>90%</span></div>
+              <div class="bar"><i data-level="90"></i></div>
+              <div class="skill-row"><span>Back-end &amp; APIs</span><span>70%</span></div>
+              <div class="bar"><i data-level="70"></i></div>
+            </div>
+            <h3>🌐 Tools &amp; languages</h3>
+            <!-- ✏️ EDIT: your tools -->
+            <div class="chips">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+              <span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Node.js</span>
+              <span class="chip">Tailwind</span><span class="chip">Figma</span><span class="chip">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected work</span>
+          <h2>Things I've built</h2>
+          <p>A few sample projects. Click <strong>Details</strong> on any card to see the animated modal.</p>
+          <div class="head-rule"></div>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter" type="button" data-filter="code" aria-pressed="false">Code</button>
+        </div>
+
+        <!-- ✏️ EDIT: copy an <article> to add a project. data-category drives the filters. -->
+        <div class="projects" id="project-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="thumb g1"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">📊</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Web app</span><span>2026</span></div>
+              <h3>Insight Dashboard</h3>
+              <p>A real-time analytics dashboard with customizable widgets and dark mode.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">Charts</span><span class="tag">TypeScript</span></div>
+              <div class="project-links"><a href="https://github.com/yourname" target="_blank" rel="noopener">Code ↗</a><a href="https://example.com" target="_blank" rel="noopener">Live demo ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="thumb g2"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">🧭</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Website</span><span>2025</span></div>
+              <h3>Nomad Travel Guide</h3>
+              <p>A responsive travel site with itinerary planning and offline-friendly pages.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <div class="project-links"><a href="https://github.com/yourname" target="_blank" rel="noopener">Code ↗</a><a href="https://example.com" target="_blank" rel="noopener">Live demo ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <div class="thumb g3"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">🌸</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Brand design</span><span>2025</span></div>
+              <h3>Bloom Identity</h3>
+              <p>A full visual identity system: logo, color palette, type scale, and components.</p>
+              <div class="tags"><span class="tag">Figma</span><span class="tag">Branding</span><span class="tag">Design system</span></div>
+              <div class="project-links"><a href="https://example.com" target="_blank" rel="noopener">Case study ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="code">
+            <div class="thumb g4"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">✅</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Open source</span><span>2025</span></div>
+              <h3>TaskFlow CLI</h3>
+              <p>A tiny command-line task manager with natural-language due dates.</p>
+              <div class="tags"><span class="tag">Node.js</span><span class="tag">CLI</span><span class="tag">npm</span></div>
+              <div class="project-links"><a href="https://github.com/yourname" target="_blank" rel="noopener">Code ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="code">
+            <div class="thumb g5"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">⛅</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Code</span><span>2024</span></div>
+              <h3>Weather Now</h3>
+              <p>A minimal weather app using a public API, with geolocation and unit switching.</p>
+              <div class="tags"><span class="tag">JavaScript</span><span class="tag">REST API</span><span class="tag">CSS</span></div>
+              <div class="project-links"><a href="https://github.com/yourname" target="_blank" rel="noopener">Code ↗</a><a href="https://example.com" target="_blank" rel="noopener">Live demo ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <div class="thumb g6"><div class="thumb-bar"><i></i><i></i><i></i></div><span class="thumb-glyph">☕</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Landing page</span><span>2024</span></div>
+              <h3>Daily Grind Coffee</h3>
+              <p>A warm, single-page site for a local café with a menu and store hours.</p>
+              <div class="tags"><span class="tag">UI design</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+              <div class="project-links"><a href="https://example.com" target="_blank" rel="noopener">Live demo ↗</a><button class="details-btn" type="button">Details →</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Experience</span>
+          <h2>Where I've worked</h2>
+          <div class="head-rule"></div>
+        </div>
+        <!-- ✏️ EDIT: your real roles -->
+        <div class="timeline" id="timeline">
+          <div class="timeline-item reveal">
+            <span class="when">2023 — PRESENT</span>
+            <h3>Senior Front-End Developer</h3>
+            <span class="where">Northstar Studio · Remote</span>
+            <p>Lead the front-end for three client products, built a shared component library, and cut page load times by 40%.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="when">2021 — 2023</span>
+            <h3>UI Developer</h3>
+            <span class="where">Brightwave Digital · Manila</span>
+            <p>Designed and shipped marketing sites and dashboards, working closely with designers and backend engineers.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="when">2020 — 2021</span>
+            <h3>Freelance Web Developer</h3>
+            <span class="where">Self-employed</span>
+            <p>Built websites for small businesses and nonprofits, from first sketch to launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Let's work together</h2>
+          <p>Have a project in mind, or just want to say hi? My inbox is always open — I'll get back to you within a couple of days.</p>
+          <div class="contact-actions">
+            <!-- ✏️ EDIT: your email (also in the EMAIL constant at the bottom) -->
+            <a class="btn-primary magnetic" href="/cdn-cgi/l/email-protection#d7bfb2bbbbb897b2afb6baa7bbb2f9b4b8ba">✉️ Email me</a>
+            <button class="btn-outline magnetic" id="copy-email" type="button">📋 Copy email</button>
+          </div>
+          <!-- ✏️ EDIT: your social links -->
+          <div class="socials">
+            <a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://x.com/yourname" target="_blank" rel="noopener">X / Twitter ↗</a>
+          </div>
+          <p id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Alex Condiman. Built with plain HTML, CSS &amp; JavaScript.</span>
+      <a href="#home">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <!-- ================= PROJECT MODAL ================= -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close details" data-close>✕</button>
+      <div class="modal-thumb" id="modal-thumb"></div>
+      <span class="eyebrow" id="modal-category"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <div class="tags" id="modal-tags"></div>
+      <div class="project-links" id="modal-links"></div>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script src="script.js" defer></script>
+</body>
+</html>
